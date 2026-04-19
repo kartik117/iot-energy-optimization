@@ -1,0 +1,3 @@
+Scenario,Total Energy (kWh),Total Cost ($),Peak Power (kW),Peak Violations,Comfort Violations
+Baseline,913.48,112.84,12.196,416,1593
+Optimized,833.25,101.27,10.497,352,1593

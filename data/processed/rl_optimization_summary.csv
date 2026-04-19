@@ -1,0 +1,4 @@
+Strategy,Cost Reduction (%),Peak Violations
+Baseline,0.0,416
+Rule-Based Optimizer,10.253456221198162,see script 06
+RL Agent (Q-Learning),1.7074326264155317,406
